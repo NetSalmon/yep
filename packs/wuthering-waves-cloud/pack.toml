@@ -1,0 +1,40 @@
+[pack]
+id = "wuthering-waves-cloud"
+name = "鸣潮（云游戏测试包）"
+version = "0.1.0"
+description = "参考 ok-wuthering-waves 设计的云鸣潮轻量测试 Game Pack（诊断、进入游戏测试、对话/拾取触发器）"
+min_yep_version = "0.1.0"
+
+[target]
+preferred = ["browser_cdp", "windows_window"]
+reference_resolution = [1280, 720]
+
+[target.browser_cdp]
+initial_url = "https://mc.kurogames.com/cloud/"
+url_pattern = "*mc.kurogames.com/cloud*"
+# attach_endpoint = "http://127.0.0.1:9222" # 预留：连接已有浏览器调试端口
+
+[target.windows_window]
+process_names = ["Client-Win64-Shipping.exe"]
+title_regex = "鸣潮"
+
+[permissions]
+allow_network = false
+allow_notify = true
+allow_shell = false
+
+[[tasks]]
+id = "diagnosis"
+entry = "scripts/tasks/diagnosis.ts"
+kind = "one_time"
+
+[[tasks]]
+id = "auto_login"
+entry = "scripts/tasks/auto_login.ts"
+kind = "one_time"
+
+[[tasks]]
+id = "auto_pick_and_skip"
+entry = "scripts/tasks/auto_pick_and_skip.ts"
+kind = "trigger"
+interval_ms = 500

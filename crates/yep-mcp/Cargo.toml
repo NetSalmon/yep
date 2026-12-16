@@ -1,0 +1,24 @@
+[package]
+name = "yep-mcp"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+axum.workspace = true
+chrono.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+tracing.workspace = true
+uuid.workspace = true
+yep-core.workspace = true
+yep-device.workspace = true
+yep-script.workspace = true
+yep-vision.workspace = true
+
+[dev-dependencies]
+http-body-util.workspace = true
+tower.workspace = true

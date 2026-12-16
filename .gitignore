@@ -1,0 +1,8 @@
+/target
+/logs
+/configs
+/profiles
+node_modules/
+apps/yep-desktop/ui/dist/
+apps/yep-desktop/src-tauri/target/
+.DS_Store

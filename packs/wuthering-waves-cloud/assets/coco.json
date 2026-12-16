@@ -1,0 +1,20 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "file_name": "cloud_ref_720p.png",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "categories": [
+    { "id": 1, "name": "cloud_enter_game" },
+    { "id": 2, "name": "dialog_skip" },
+    { "id": 3, "name": "pick_f_icon" }
+  ],
+  "annotations": [
+    { "id": 1, "image_id": 1, "category_id": 1, "bbox": [540, 560, 200, 48] },
+    { "id": 2, "image_id": 1, "category_id": 2, "bbox": [48, 28, 96, 36] },
+    { "id": 3, "image_id": 1, "category_id": 3, "bbox": [780, 360, 44, 44] }
+  ]
+}

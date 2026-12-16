@@ -1,0 +1,24 @@
+[pack]
+id = "demo-browser"
+name = "Demo Browser Pack"
+version = "0.1.0"
+description = "Starter Game Pack demonstrating TypeScript tasks, relative imports, and Browser CDP / Mock execution"
+min_yep_version = "0.1.0"
+
+[target]
+preferred = ["browser_cdp"]
+reference_resolution = [1280, 720]
+
+[target.browser_cdp]
+initial_url = "https://example.com"
+# attach_endpoint = "http://127.0.0.1:9222" # 预留选项（后续实现）
+
+[permissions]
+allow_network = false
+allow_notify = true
+allow_shell = false
+
+[[tasks]]
+id = "smoke"
+entry = "scripts/tasks/smoke.ts"
+kind = "one_time"

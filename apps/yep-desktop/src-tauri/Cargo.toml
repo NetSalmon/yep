@@ -1,0 +1,23 @@
+[package]
+name = "yep-desktop"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+base64 = "0.22"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = { version = "2", features = [] }
+tokio = { version = "1", features = ["full"] }
+tokio-util = "0.7"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+yep-core = { path = "../../../crates/yep-core" }
+yep-device = { path = "../../../crates/yep-device" }
+yep-mcp = { path = "../../../crates/yep-mcp" }
+yep-script = { path = "../../../crates/yep-script" }
+yep-vision = { path = "../../../crates/yep-vision" }

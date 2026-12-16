@@ -1,0 +1,19 @@
+[package]
+name = "yep-vision"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+default = []
+# Optional ONNX Runtime feature (enable when deploying with PaddleOCR / YOLO ONNX models)
+onnx = []
+
+[dependencies]
+async-trait.workspace = true
+image.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+yep-device.workspace = true

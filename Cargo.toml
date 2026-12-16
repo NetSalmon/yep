@@ -1,0 +1,47 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/yep-device",
+    "crates/yep-vision",
+    "crates/yep-script",
+    "crates/yep-core",
+    "crates/yep-mcp",
+    "crates/yep-cli",
+]
+exclude = ["apps/yep-desktop/src-tauri"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+authors = ["yep contributors"]
+
+[workspace.dependencies]
+anyhow = "1"
+async-trait = "0.1"
+axum = "0.8"
+base64 = "0.22"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4", features = ["derive"] }
+futures-util = "0.3"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+oxc = { version = "0.163", features = ["semantic", "transformer", "codegen"] }
+rquickjs = { version = "0.15", features = ["full-async", "classes", "array-buffer", "parallel"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", features = ["full"] }
+tokio-tungstenite = "0.26"
+tokio-util = "0.7"
+toml = "0.8"
+tower = { version = "0.5", features = ["util"] }
+http-body-util = "0.1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+uuid = { version = "1", features = ["v4"] }
+
+yep-device = { path = "crates/yep-device" }
+yep-vision = { path = "crates/yep-vision" }
+yep-script = { path = "crates/yep-script" }
+yep-core = { path = "crates/yep-core" }
+yep-mcp = { path = "crates/yep-mcp" }

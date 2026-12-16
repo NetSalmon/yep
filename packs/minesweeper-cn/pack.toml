@@ -1,0 +1,24 @@
+[pack]
+id = "minesweeper-cn"
+name = "网页扫雷 (minesweeper.cn)"
+version = "0.1.0"
+description = "纯视觉识别 + 约束推理 + 概率选格的网页端自动扫雷测试包"
+min_yep_version = "0.1.0"
+
+[target]
+preferred = ["browser_cdp"]
+reference_resolution = [1280, 720]
+
+[target.browser_cdp]
+initial_url = "https://www.minesweeper.cn/"
+url_pattern = "*minesweeper.cn*"
+
+[permissions]
+allow_network = false
+allow_notify = true
+allow_shell = false
+
+[[tasks]]
+id = "auto_play"
+entry = "scripts/tasks/auto_play.ts"
+kind = "one_time"
